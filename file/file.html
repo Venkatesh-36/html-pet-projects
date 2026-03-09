@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script src="https://kit.fontawesome.com/c4b356fc4f.js" crossorigin="anonymous"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap" rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>file</title>
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+        .main {
+            width: 100vw;
+            display: flex;
+            flex-wrap: wrap;
+            flex-direction: row;
+            font-family: 'Lato', sans-serif;
+        }
+        .left {
+            width: 35%;
+            height: 100%;
+            background-image: url("file14.jpg");
+            background-repeat: no-repeat;
+            display: flex;
+            background-size: cover;
+            flex-wrap: wrap;
+            flex-direction: column;
+            justify-content: space-between;
+            position: fixed;
+            top: 1px;
+        }
+        .left1 {
+            width: 35%;
+        }
+        p {
+            opacity: 0.5;
+            font-size: 20px;
+        }
+        .right {
+            width: 65%;
+            height: 1px;
+            padding: 5%;
+            line-height: 35px;
+        }
+        h1 {
+            line-height: 60px;
+            margin-bottom: 60px;
+        }
+        button {
+            border: none;
+            border: 1px solid gray;
+            border-radius: 10px;
+            height: 70px;
+            width: 200px;
+            text-align: center;
+            padding: 20px;
+            font-size: 20px;
+            margin-top: 40px;
+            margin-bottom: 70px;
+            opacity: 0.5;
+        }
+        hr {
+            margin-bottom: 50px;
+            opacity: 0.5;
+        }
+        .pic {
+            width: 95%;
+            margin-top: 20px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+        }
+        .album1 {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+        }
+        .album2 {
+            display: flex;
+            flex-wrap: wrap;
+        }
+        h2 {
+            margin-bottom: 20px;
+        }
+        .small {
+            width: 300px;
+            height: 60px;
+            font-size: 20px;
+            padding: 10px;
+            border: none;
+            background-color: #F7F7F7;
+            margin-right: 20px;
+            margin-top: 30px;
+        }
+        textarea {
+            width: 95%;
+            margin-top: 30px;
+            font-size: 20px;
+            padding: 10px;
+            border: none;
+            background-color: #F7F7F7;
+        }
+        .input {
+            margin-right: 50px;
+            opacity: 0.5;
+        }
+        .icon {
+            display: flex;
+            flex-wrap: wrap;
+            margin-top: 30px;
+        }
+        i {
+            margin-top: 10px;
+            margin-right: 20px;
+            font-size: 25px;
+        }
+        .photo {
+            border-radius: 70px;
+            margin-bottom: 20px;
+        }
+        .content {
+            color: white;
+            text-align: right;
+            font-size: 30px;
+            line-height: 40px;
+            margin-top: 15%;
+            margin-right: 80px;
+        }
+        .image {
+            opacity: 0.8;
+            display: flex;
+            flex-wrap: wrap;
+            font-size: 30px;
+            text-align: right;
+            margin-bottom: 10px;
+            justify-content: right;
+            margin-top: 10%;
+        }
+        .fa-brands,.fa-solid {
+            opacity: 0.5;
+        }
+        h2 {
+            opacity: 0.5;
+            font-size: 30px;
+        }
+        h3 {
+            font-size: 25px;
+            opacity: 0.5;
+        }
+        h1 {
+            opacity: 0.5;
+        }
+        .box {
+            width: 475px;
+            display: flex;
+            flex-wrap: wrap;
+            flex-direction: column;
+            line-height: 30px;
+        }
+        button:hover {
+            color: green;
+            background-color: white;
+            border: 2px solid green;
+        }
+        .right1 {
+            display: flex;
+            flex-direction: column;
+        }
+        .image2 {
+            margin-top: 200px;
+            display: flex;
+            flex-direction: column;
+            flex-wrap: wrap;
+        }
+        @media (max-width: 1000px) {
+           .main {
+                flex-direction: column;
+                position: none;
+            }
+            .left {
+                width: 100%;
+                height: 50vh;
+                background-image: cover;
+                position: static;
+                background-size: none;
+            }
+            .content {
+                text-align: center;
+                width: 100vw;
+                height: none;
+            }
+            .image {
+                justify-content: center;
+                display: flex;
+            }
+            .image2 {
+                height: none;
+                width: 0;
+            }
+            .image {
+                background-image: url("file14.jpg");
+                width: 100vw;
+                height: 10vh;
+                position: relative;
+                background-position: bottom;
+                display: flex;
+                align-items: center;
+                background-repeat: no-repeat;
+                background-size: cover;
+                top: 270rem;
+            }
+            .left1 {
+                width: 100vw;
+                position: static;
+            }
+            .right {
+                margin: auto;
+                padding: none;
+            }
+            .hide {
+                display: none;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="main">
+        <div class="left1">
+            <div class="left">
+                <div class="content">
+                    <img src="avatar.jpg" class="photo">
+                    <h6 style="font-size: 30px;">Col at
+                        Sapien<span style="opacity:0.5;">, cep augue sociis<br> vestibulum amet faucibus natoque<br> commodo at Vestibulum.</span>
+                    </h6>
+                    <div class="image2">
+                        <div class="image">
+                            <i class="fa-brands fa-twitter" style="color: #ffffff;"></i>
+                            <i class="fa-brands fa-github" style="color: #ffffff;"></i>
+                            <i class="fa-solid fa-basketball" style="color: #ffffff;"></i>
+                            <i class="fa-solid fa-envelope" style="color: #ffffff;"></i><br>
+
+                        </div>
+                        <p class="hide" style="margin-right: 20px;">© Untitled</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="right">
+            <div>
+                <h1>Ipsum lorem dolor aliquam ante commodo <br>magna sed accumsan arcu neque.</h1>
+                <p>Accumsan orci faucibus id eu lorem semper. Eu ac iaculis ac nunc nisi lorem vulputate lorem neque
+                    cubilia ac in adipiscing in curae lobortis tortor primis integer massa adipiscing id nisi accumsan
+                    pellentesque commodo blandit enim arcu non at amet id arcu magna. Accumsan orci faucibus id eu lorem
+                    semper nunc nisi lorem vulputate lorem neque cubilia.</p>
+                <button>Learn More</button>
+            </div>
+            <hr>
+            <div class="right1">
+                <h2>Recent Work</h2>
+                <div class="album1">
+                    <div class="box">
+                        <img src="place1.png" class="pic">
+                        <h3>Magna sed consequat tempus</h3>
+                        <p>Lorem ipsum dolor sit amet nisl sed nullam feugiat.</p>
+                    </div>
+                    <div class="box">
+                        <img src="place2.png" class="pic">
+                        <h3>Ultricies lacinia interdum</h3>
+                        <p>Lorem ipsum dolor sit amet nisl sed nullam feugiat.</p>
+                    </div>
+                </div>
+                <div class="album1">
+                    <div class="box">
+                        <img src="place3.png" class="pic">
+                        <h3>Tortor metus commodo</h3>
+                        <p>Lorem ipsum dolor sit amet nisl sed nullam feugiat.</p>
+                    </div>
+                    <div class="box">
+                        <img src="place4.png" class="pic">
+                        <h3>Quam neque phasellus</h3>
+                        <p>Lorem ipsum dolor sit amet nisl sed nullam feugiat.</p>
+                    </div>
+                </div>
+                <div class="album1">
+                    <div class="box">
+                        <img src="place5.png" class="pic">
+                        <h3>Nunc enim commodo aliquet</h3>
+                        <p>Lorem ipsum dolor sit amet nisl sed nullam feugiat.</p>
+                    </div>
+                    <div class="box">
+                        <img src="place6.png" class="pic">
+                        <h3>Nunc enim commodo aliquet</h3>
+                        <p>Lorem ipsum dolor sit amet nisl sed nullam feugiat.</p>
+                    </div>
+                </div>
+                <button>Full Portfolio</button>
+            </div>
+            <hr>
+            <h2>Get In Touch</h2>
+            <p>Accumsan pellentesque commodo blandit enim arcu non at amet id arcu magna. Accumsan orci faucibus id eu
+                lorem semper nunc nisi lorem vulputate lorem neque lorem ipsum dolor.</p>
+            <div class="album2">
+                <div class="input">
+                    <input type="text" placeholder="Name" class="small"><input type="Email" placeholder="email" class="small"><br>
+                    <textarea rows="8" cols="50" placeholder="Message"></textarea>
+                </div>
+                <div class="address">
+                    <div class="icon"> <i class="fa-solid fa-house-chimney" style="color: #b0b0b0;"></i>
+                        <p>1234 Somewhere Rd.<br> Nashville, TN 00000 <br>United States </p>
+                    </div>
+                    <div class="icon"><i class="fa-solid fa-mobile-screen-button" style="color: #b0b0b0;"></i>
+                        <p>000-000-0000 </p>
+                    </div>
+                    <div class="icon"><i class="fa-solid fa-envelope" style="color: #b0b0b0;"></i>
+                        <p>hello@untitled.tld</p>
+                    </div>
+                </div>
+            </div>
+            <button>Send message</button>
+        </div>
+    </div>
+</body>
+
+</html>>tml>
